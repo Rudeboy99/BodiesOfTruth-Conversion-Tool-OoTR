@@ -11,9 +11,6 @@ the Lens of Truth.
 | **Without the lens** | the NPC wears their normal outfit. |
 | **Through the lens** | the NPC wears the modded outfit. |
 
-Optionally pick a **base mod**: the NPC then wears that mod's outfit without the
-lens, instead of their normal one.
-
 
 ## 0. GUI
 
